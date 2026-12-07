@@ -1,5 +1,68 @@
 [
   {
+    "videoId": "3rdrEx3HTvM",
+    "title": "Contributing to OSS 101 with Angular",
+    "date": "2026-12-02",
+    "description": "This Wednesday I'll be joined by Erkam Yaman, an Angular contributor working on docs and docs-infra, to talk about contributing to open source with Angular. We'll cover how to land your first PR in angular/angular, where to start as a first-timer (docs, translations, or \"good first issue\"), and what actually helps get a PR reviewed fast. Join us this Wednesday, December 2nd at 4:30 PM UTC!",
+    "link": "https://www.youtube.com/watch?v=3rdrEx3HTvM",
+    "embedLink": "https://www.youtube.com/embed/3rdrEx3HTvM",
+    "thumbnail": "https://i.ytimg.com/vi/3rdrEx3HTvM/hqdefault.jpg",
+    "tags": [
+      "angular"
+    ]
+  },
+  {
+    "videoId": "nt3Z7QqFjWE",
+    "title": "Offline Angular",
+    "date": "2026-11-25",
+    "description": "We already covered some mobile Angular capabilities with Angular Native, and it got me thinking that you can do a lot with mobile using Angular beyond simply having a responsive design So, this week, we will talk about Progressive Web Apps: what they are, how to make one, when to use it vs having a standalone mobile app, and implementation details: service workers, offline support, and (limited) native capabilities Join us this Wednesday to learn more!",
+    "link": "https://www.youtube.com/watch?v=nt3Z7QqFjWE",
+    "embedLink": "https://www.youtube.com/embed/nt3Z7QqFjWE",
+    "thumbnail": "https://i.ytimg.com/vi/nt3Z7QqFjWE/hqdefault.jpg",
+    "tags": [
+      "angular"
+    ]
+  },
+  {
+    "videoId": "8rQlTTIBgSY",
+    "title": "Hands On: Web APIs",
+    "date": "2026-11-18",
+    "description": "I have been fascinated with different obscure but very useful web APIs recently. So this week I thought, why not just talk about that, but of course in the context of your Angular applications. This Wednesday, join me as we explore different web APIs in your Angular apps.",
+    "link": "https://www.youtube.com/watch?v=8rQlTTIBgSY",
+    "embedLink": "https://www.youtube.com/embed/8rQlTTIBgSY",
+    "thumbnail": "https://i.ytimg.com/vi/8rQlTTIBgSY/hqdefault.jpg",
+    "tags": [
+      "angular"
+    ]
+  },
+  {
+    "videoId": "I6eUQDHQDeU",
+    "title": "Hands On: Agentic Angular UI",
+    "date": "2026-11-11",
+    "description": "We have covered WebMCP, AG-UI, Google ADK, and CopilotKit in past sessions. Turns out, we have the full capacity to start building truly agentic frontends (beyond a silly \"Ask AI\" chatbox). So, this week, let us do exactly this: build an agentic Angular UI on a challenging task where we apply all of these we already explored",
+    "link": "https://www.youtube.com/watch?v=I6eUQDHQDeU",
+    "embedLink": "https://www.youtube.com/embed/I6eUQDHQDeU",
+    "thumbnail": "https://i.ytimg.com/vi/I6eUQDHQDeU/hqdefault.jpg",
+    "tags": [
+      "angular",
+      "ai"
+    ]
+  },
+  {
+    "videoId": "yDvhEGxoohA",
+    "title": "Hands on: NgRx Toolkit",
+    "date": "2026-11-04",
+    "description": "Last week we talked about TanStack Query in Angular, and naturally, next we are going to cover NgRx Toolkit! I'm telling you, if you are already using Signal Store, this library is a must-have for your Angular apps Join me this Wednesday as we explore it in depth",
+    "link": "https://www.youtube.com/watch?v=yDvhEGxoohA",
+    "embedLink": "https://www.youtube.com/embed/yDvhEGxoohA",
+    "thumbnail": "https://i.ytimg.com/vi/yDvhEGxoohA/hqdefault.jpg",
+    "tags": [
+      "angular",
+      "ngrx",
+      "signals"
+    ]
+  },
+  {
     "videoId": "iY-ki8byjFc",
     "title": "Hands on: TanStack Query",
     "date": "2026-10-28",
