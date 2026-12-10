@@ -1,5 +1,17 @@
 [
   {
+    "videoId": "qTSM5bM5brg",
+    "title": "Angular + shadcn",
+    "date": "2026-12-09",
+    "description": "Join me as we take a closer look at vercel-labs/ui: how its framework-agnostic @ui-sdk/core and Angular adapter work, what \"a library of behaviors for agents\" actually means in practice, and how it stacks up against Angular Aria, Angular Material, and others.",
+    "link": "https://www.youtube.com/watch?v=qTSM5bM5brg",
+    "embedLink": "https://www.youtube.com/embed/qTSM5bM5brg",
+    "thumbnail": "https://i.ytimg.com/vi/qTSM5bM5brg/hqdefault.jpg",
+    "tags": [
+      "angular"
+    ]
+  },
+  {
     "videoId": "3rdrEx3HTvM",
     "title": "Contributing to OSS 101 with Angular",
     "date": "2026-12-02",

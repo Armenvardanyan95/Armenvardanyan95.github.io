@@ -1,5 +1,16 @@
 [
   {
+    "img": "https://storage.ghost.io/c/3f/63/3f6333b8-1f83-4017-8426-91bfbc264d81/content/images/2026/12/ag-ui-feature-1.jpg",
+    "link": "https://www.angularspace.com/full-stack-agentic-ui-angular-ag-ui-and-google-adk/",
+    "title": "Full-Stack Agentic UI: Angular, AG-UI, and Google ADK",
+    "date": "Dec 08, 2026",
+    "description": "Writing AI apps seems easy and straightforward; after all, it is usually some form of textbox, some chat interfaces, maybe a conversation history. Pretty easy to spin up Claude and make it build something like that. However, modern agentic applications require a bit more...",
+    "tags": [
+      "angular",
+      "ai"
+    ]
+  },
+  {
     "img": "https://storage.ghost.io/c/3f/63/3f6333b8-1f83-4017-8426-91bfbc264d81/content/images/size/w1200/2026/01/Generated-Image-January-22--2026---2_04PM.jpeg",
     "link": "https://www.angularspace.com/gemini-and-angular-part-ii-creating-generative-uis/",
     "title": "Gemini and Angular, Part III: Creating Generative UIs",
