@@ -1,5 +1,16 @@
 [
   {
+    "img": "https://storage.ghost.io/c/3f/63/3f6333b8-1f83-4017-8426-91bfbc264d81/content/images/2026/12/small-ai-improvements-feature.jpg",
+    "link": "https://www.angularspace.com/small-things-ai-can-improve-inside-your-angular-app/",
+    "title": "Small Things AI Can Improve Inside Your Angular App",
+    "date": "Dec 15, 2026",
+    "description": "Nowadays, everyone is shoving AI chatbot features and agentic features into their frontend applications, and Angular apps are no different. And it can certainly be very annoying when a business slaps a chat box on the right side of the app and calls it a day and starts naming their",
+    "tags": [
+      "angular",
+      "ai"
+    ]
+  },
+  {
     "img": "https://storage.ghost.io/c/3f/63/3f6333b8-1f83-4017-8426-91bfbc264d81/content/images/2026/12/ag-ui-feature-1.jpg",
     "link": "https://www.angularspace.com/full-stack-agentic-ui-angular-ag-ui-and-google-adk/",
     "title": "Full-Stack Agentic UI: Angular, AG-UI, and Google ADK",
