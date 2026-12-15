@@ -1,17 +1,5 @@
 [
   {
-    "videoId": "isTwIp12Vp4",
-    "title": "Agentic UI with Open Standards",
-    "date": "2026-12-16",
-    "description": "We have an amazing guest joining us this Wednesday: Manfred Steyer, GDE, founder of Angular Architects, and an incredible mentor to so many of us in the Angular community!\n\nTogether, we're talking Agentic UI with Open Standards: how AG-UI, A2UI, and MCP Apps work with Angular, rendering dynamic AI UI with your own design system, and staying model-agnostic. Bring your questions and join us live!",
-    "link": "https://www.youtube.com/watch?v=isTwIp12Vp4",
-    "embedLink": "https://www.youtube.com/embed/isTwIp12Vp4",
-    "thumbnail": "https://i.ytimg.com/vi/isTwIp12Vp4/hqdefault.jpg",
-    "tags": [
-      "angular"
-    ]
-  },
-  {
     "videoId": "qTSM5bM5brg",
     "title": "Angular + shadcn",
     "date": "2026-12-09",
