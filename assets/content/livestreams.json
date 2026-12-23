@@ -1,5 +1,17 @@
 [
   {
+    "videoId": "pVq6zbZ34C8",
+    "title": "Angular Without Boundaries",
+    "date": "2026-12-23",
+    "description": "Our last guests of the year: the NativeScript core team!\nNathan Walker, Eduardo Speroni, and Osei Fortune are joining me this Wednesday to talk Angular Without Boundaries: running Angular natively with NativeScript, sharing code between web and mobile, and what's coming next. Going live at 4:30 PM UTC, bring your questions!",
+    "link": "https://www.youtube.com/watch?v=pVq6zbZ34C8",
+    "embedLink": "https://www.youtube.com/embed/pVq6zbZ34C8",
+    "thumbnail": "https://i.ytimg.com/vi/pVq6zbZ34C8/hqdefault.jpg",
+    "tags": [
+      "angular"
+    ]
+  },
+  {
     "videoId": "isTwIp12Vp4",
     "title": "Agentic UI with Open Standards",
     "date": "2026-12-16",
